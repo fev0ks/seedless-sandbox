@@ -1,0 +1,21 @@
+# Секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Сборка и зависимости
+node_modules/
+dist/
+bin/
+coverage/
+
+# Foundry
+contracts/out/
+contracts/cache/
+
+# Система и IDE
+.DS_Store
+.idea/
+.vscode/
